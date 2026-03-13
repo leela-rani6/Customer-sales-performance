@@ -2,7 +2,7 @@ Customer Sales Performance Tracker (Excel)
 
 Project Overview
 
-The dataset contains 23 columns and 51,291 rows of sales data. Two additional columns were added during preprocessing to support further analysis.
+The dataset contains 24 columns and 51,291 rows of sales data. Two additional columns were added during preprocessing to support further analysis.
 
 The dataset provides detailed information about customer orders including customer details, order dates, product categories, quantity sold, sales amount, profit, discount, shipping mode, and geographical information such as region, city, and state.
 
@@ -44,3 +44,4 @@ Tools Used
 Author
 
 Leela Rani
+
